@@ -1,0 +1,14 @@
+C:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.AssemblyInfoInputs.cache
+C:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.AssemblyInfo.cs
+C:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.csproj.CoreCompileInputs.cache
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\bin\Debug\net9.0\jogo da velha ptbr.exe
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\bin\Debug\net9.0\jogo da velha ptbr.deps.json
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\bin\Debug\net9.0\jogo da velha ptbr.runtimeconfig.json
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\bin\Debug\net9.0\jogo da velha ptbr.dll
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\bin\Debug\net9.0\jogo da velha ptbr.pdb
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.dll
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\refint\jogo da velha ptbr.dll
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.pdb
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\jogo da velha ptbr.genruntimeconfig.cache
+c:\Users\bibid\OneDrive\Área de Trabalho\back-end\jogo da velha ptbr\obj\Debug\net9.0\ref\jogo da velha ptbr.dll
